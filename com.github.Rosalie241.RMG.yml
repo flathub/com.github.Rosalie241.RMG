@@ -94,8 +94,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Rosalie241/RMG.git
-        tag: v0.9.1
-        commit: d16e25474dfc56787d82f02b0fb664def58b7f2a
+        tag: v0.9.2
+        commit: 4598db8e3eaed156d2724c63222a89d32e9a462f
         x-checker-data:
           is-main-source: true
           type: git
